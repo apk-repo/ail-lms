@@ -3835,19 +3835,19 @@
    "round": 8,
    "kickoff": 1796412600,
    "venue": "Aviva back pitch",
-   "status": "fixture",
+   "status": "result",
    "postponed": false,
    "home": {
     "id": "57203",
     "name": "Lansdowne",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/3171/new lansdowne logo.gif",
-    "score": null
+    "score": 10
    },
    "away": {
     "id": "57237",
     "name": "Terenure College",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/3161/Clear Background.jpg",
-    "score": null
+    "score": 42
    }
   },
   {
@@ -3857,19 +3857,19 @@
    "round": 8,
    "kickoff": 1796414400,
    "venue": "Corinthian Park",
-   "status": "fixture",
+   "status": "result",
    "postponed": false,
    "home": {
     "id": "57181",
     "name": "Galway Corinthians",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2994/Corinthians Logo.png",
-    "score": null
+    "score": 27
    },
    "away": {
     "id": "57193",
     "name": "Galwegians",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/11427/galwegians.jpg",
-    "score": null
+    "score": 7
    }
   },
   {
