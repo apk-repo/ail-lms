@@ -1,15 +1,15 @@
 {
- "fixturesChangedAt": "2026-12-05T18:59:41.134Z",
- "checkedAt": "2026-12-05T18:59:41.134Z",
+ "fixturesChangedAt": "2026-12-12T06:04:52.348Z",
+ "checkedAt": "2026-12-12T06:04:52.348Z",
  "total": 450,
  "divisions": [
   {
    "comp": "215682",
    "division": "2A",
    "ok": true,
-   "fixtures": 50,
-   "results": 40,
-   "scored": 40
+   "fixtures": 49,
+   "results": 41,
+   "scored": 41
   },
   {
    "comp": "215683",
@@ -39,9 +39,9 @@
    "comp": "215686",
    "division": "2BN",
    "ok": true,
-   "fixtures": 50,
-   "results": 40,
-   "scored": 40
+   "fixtures": 49,
+   "results": 41,
+   "scored": 41
   }
  ]
 }

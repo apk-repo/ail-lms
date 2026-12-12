@@ -4385,19 +4385,19 @@
    "round": 9,
    "kickoff": 1797017400,
    "venue": "Thomond Park",
-   "status": "fixture",
+   "status": "result",
    "postponed": false,
    "home": {
     "id": "57245",
     "name": "UL Bohemian",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/11477/logo.jpg",
-    "score": null
+    "score": 13
    },
    "away": {
     "id": "57229",
     "name": "Shannon",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/4120/Shannon RFC.jpg",
-    "score": null
+    "score": 20
    }
   },
   {
@@ -4407,19 +4407,19 @@
    "round": 9,
    "kickoff": 1797019200,
    "venue": "Malahide",
-   "status": "fixture",
+   "status": "result",
    "postponed": false,
    "home": {
     "id": "247851",
     "name": "Malahide",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/3179/42023417-487D-4583-9586-1420478BE4CB.jpeg",
-    "score": null
+    "score": 35
    },
    "away": {
     "id": "170675",
     "name": "Skerries",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/3162/Skerries RFC New Approved Logo 2020.PNG",
-    "score": null
+    "score": 24
    }
   },
   {
