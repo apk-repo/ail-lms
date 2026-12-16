@@ -4473,19 +4473,19 @@
    "round": 9,
    "kickoff": 1797085800,
    "venue": "Energia Park",
-   "status": "fixture",
+   "status": "result",
    "postponed": false,
    "home": {
     "id": "57221",
     "name": "Old Wesley",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/3167/old_wesley.jpg",
-    "score": null
+    "score": 18
    },
    "away": {
     "id": "57203",
     "name": "Lansdowne",
     "logo": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/3171/new lansdowne logo.gif",
-    "score": null
+    "score": 15
    }
   },
   {

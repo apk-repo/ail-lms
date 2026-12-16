@@ -1,6 +1,6 @@
 {
- "fixturesChangedAt": "2026-12-12T22:11:56.549Z",
- "checkedAt": "2026-12-12T22:11:56.549Z",
+ "fixturesChangedAt": "2026-12-16T02:43:14.566Z",
+ "checkedAt": "2026-12-16T02:43:14.566Z",
  "total": 450,
  "divisions": [
   {
@@ -23,9 +23,9 @@
    "comp": "215684",
    "division": "1A",
    "ok": true,
-   "fixtures": 46,
-   "results": 44,
-   "scored": 44
+   "fixtures": 45,
+   "results": 45,
+   "scored": 45
   },
   {
    "comp": "215685",
